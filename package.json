@@ -1,0 +1,12 @@
+{
+  "name": "eth-wallet-utils",
+  "version": "1.0.0",
+  "description": "Lightweight Ethereum wallet utilities — generate, sign, and verify",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "ethers": "^6.12.0"
+  }
+}
